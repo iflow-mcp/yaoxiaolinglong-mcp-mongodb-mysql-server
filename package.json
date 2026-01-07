@@ -1,5 +1,5 @@
 {
-  "name": "@yaoxiaolinglong/mcp-mongodb-mysql-server",
+  "name": "@iflow-mcp/yaoxiaolinglong_mcp-mongodb-mysql-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for MySQL and MongoDB database operations. Fork of @enemyrr/mcp-mysql-server with added MongoDB support.",
   "type": "module",
